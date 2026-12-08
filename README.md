@@ -8,3 +8,4 @@ Welcome to my GitHub profile! It records my learning accumulation, project pract
 - 📧 Emial：me@tinsur.cn
 - 💬 Wechat：tinsur_cn（可备注技术交流）
 - 🌐 Blog：www.tinsur.cn
+- 📝 Note：note.tinsur.cn
